@@ -1,7 +1,11 @@
 # IFCContextNet
 IFCContextNet: Context-Aware IFC Element Classification Using Geometric, Semantic, and Spatial Graphs 
 
+Semantic context graph of an IfcValve
+<img width="2100" height="977" alt="{09184ED6-7964-47F2-A461-A1DB21C4DBA1}" src="https://github.com/user-attachments/assets/1f8a8d33-ed56-4367-a7ab-c844bb67707b" />
 
+ Spatial context graph of an IfcValve
+<img width="2099" height="769" alt="image" src="https://github.com/user-attachments/assets/ca2bea2e-cddb-4ad2-b575-e9d90f57234c" />
 
 Dataset：https://bimcompnet-606lab.xaut.edu.cn/
 <img width="797" height="1092" alt="image" src="https://github.com/user-attachments/assets/678b1a5d-4c9c-4272-8272-a425dc16813c" />
